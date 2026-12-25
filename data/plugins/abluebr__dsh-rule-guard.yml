@@ -1,0 +1,6 @@
+url: https://github.com/abluebr/dsh-rule-guard
+name: abluebr/dsh-rule-guard
+category: security
+description:
+  en: 'Blocks agent reasoning, visible text and proposed tool calls when they violate scoped rules, aborts the turn and asks for a cited regeneration.'
+  zh: '在 agent 的推理内容、可见正文或拟发出的工具调用违反指定规则时拦截回复、中止当前回合，并要求引用规则原文重新生成。'
